@@ -12,7 +12,7 @@ Common roles: `system_user`, `system_admin`, `system_guest`, `team_user`, `chann
 | `Get-MMRole` | Get a role definition by name or ID |
 | `Set-MMRole` | Update the permissions for a role |
 
-> To assign roles to a specific user, use `Set-MMUserRole` (see [Users](4-Users)).
+> To assign roles to a specific user, use `Set-MMUserRole` (see [Users](04-Users)).
 
 ## Examples
 
