@@ -5,18 +5,18 @@ Supports Windows PowerShell 5.1 and PowerShell 7+.
 
 ## Table of Contents
 
-- [Getting Started](Getting-Started) — installation, connecting, first commands
-- [Connection](Connection) — connect and disconnect from the server
-- [Posts](Posts) — send, get, edit, delete, pin messages
-- [Users](Users) — create, update, disable, manage sessions and tokens
-- [Roles](Roles) — system role permissions
-- [Status](Status) — presence and custom status
-- [Channels](Channels) — create, update, archive, manage membership
-- [Teams](Teams) — create, update, archive, manage membership
-- [Emoji](Emoji) — list, upload, remove custom emoji
-- [Files](Files) — upload, download, get metadata
-- [Webhooks](Webhooks) — incoming and outgoing webhooks
-- [Bots](Bots) — create, update, enable/disable bot accounts
+- [Getting Started](1-Getting-Started) — installation, connecting, first commands
+- [Connection](2-Connection) — connect and disconnect from the server
+- [Posts](3-Posts) — send, get, edit, delete, pin messages
+- [Users](4-Users) — create, update, disable, manage sessions and tokens
+- [Roles](5-Roles) — system role permissions
+- [Status](6-Status) — presence and custom status
+- [Channels](7-Channels) — create, update, archive, manage membership
+- [Teams](8-Teams) — create, update, archive, manage membership
+- [Emoji](9-Emoji) — list, upload, remove custom emoji
+- [Files](10-Files) — upload, download, get metadata
+- [Webhooks](11-Webhooks) — incoming and outgoing webhooks
+- [Bots](12-Bots) — create, update, enable/disable bot accounts
 
 ## Quick Start
 
