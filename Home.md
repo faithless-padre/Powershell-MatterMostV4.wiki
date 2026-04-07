@@ -19,6 +19,7 @@ Supports Windows PowerShell 5.1 and PowerShell 7+.
 - [Bots](12.-Bots) — create, update, enable/disable bot accounts
 - [Reactions](13.-Reactions) — add, remove, list emoji reactions on posts
 - [Scheduled Posts](14.-Scheduled-Posts) — create and manage scheduled posts (Enterprise/Professional)
+- [System](15.-System) — server health, config, logs, audits, caches, license
 
 ## Quick Start
 
