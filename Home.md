@@ -17,6 +17,7 @@ Supports Windows PowerShell 5.1 and PowerShell 7+.
 - [Files](10.-Files) — upload, download, get metadata
 - [Webhooks](11.-Webhooks) — incoming and outgoing webhooks
 - [Bots](12.-Bots) — create, update, enable/disable bot accounts
+- [Reactions](13.-Reactions) — add, remove, list emoji reactions on posts
 
 ## Quick Start
 
